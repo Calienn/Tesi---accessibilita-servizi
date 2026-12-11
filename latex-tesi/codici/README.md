@@ -60,7 +60,7 @@ Si crea una griglia non orientata e connessa. Gli archi collegano solo vicini or
 
 ## 5. Limiti, verifiche
 
-Un solo seed e sette misure per scenario: non si può ancora generalizzare. Si potrebbe valutare più seed, ripetizioni o altri metodi.
+Un solo seed e sette misure per scenario sono limitanti : non si può usare la configurazione come una generalizzazione della scalabilità. Si potrebbe valutare l'uso di più seed, ripetizioni o altri metodi di test.
 
 Grafi piccoli, regolari , connessi e non orientati: non sono stati testati i casi limiti o casi più complessi simili a una rete stradale vera e propria
 
