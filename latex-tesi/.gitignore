@@ -33,7 +33,7 @@
 *.ind
 *.idx
 *.txt
-
+*.graphml
 # File temporanei degli editor
 *.swp
 *.swo
